@@ -1,1 +1,0 @@
-![Logic Priciple](https://github.com/SecurityLife/iOS_Malicious_Bit_Hunter/blob/main/logic%20priciple.jpg)
